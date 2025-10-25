@@ -1,0 +1,336 @@
+html,
+body {
+  position: relative;
+  height: 100%;
+}
+
+body {
+  background: #000;
+  font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #444;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.swiper-pagination {
+display: none !important;
+}
+* {
+    font-family: 'Vazirmatn', sans-serif;
+  }
+
+  body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+  }
+
+  /* استایل navbar که روی اسلایدر قرار می‌گیره */
+  .navbar {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    background: rgba(234, 233, 233, 0.859); /* نیمه‌شفاف */
+    backdrop-filter: blur(10px); /* بلور بک‌گراند */
+  }
+  .navbar .nav-link {
+    color: #000 !important;
+  }
+  .dropdown-menu {
+    background-color: #f2f2f2; /* طوسی روشن */
+  }
+  
+  .dropdown-item {
+    color: #000;
+  }
+  
+  .dropdown-item:hover {
+    background-color: #ddd;
+    color: #000;
+  }
+  
+
+  /* اسلایدر تمام صفحه */
+  .swiper {
+    width: 100%;
+    height: 100vh;
+  }
+
+  .swiper-slide {
+    background-position: center;
+    background-size: cover;
+  }
+
+  /* عکس به صورت بک‌گراند */
+  .slide-1 {
+    background-image: url('images/kmcc.jpg'); /* اسم فایل رو مطابق فایل خودت تنظیم کن */
+  }
+
+  /* navigation buttons style */
+  .swiper-button-next,
+  .swiper-button-prev {
+    color: white;
+  }
+  .navbar-brand img {
+    height: 40px; /* یا 30px اگر خیلی بزرگه */
+    object-fit: contain;
+  }
+  .km-services-bar {
+    background-color: #2a2a2a; /* تیره‌تر برای جلوه بهتر */
+    padding: 40px 0;
+  }
+  
+  .circle-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 12px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 24px;
+    transition: background-color 0.3s, color 0.3s;
+  }
+  
+  .circle-icon:hover {
+    background-color: #fff;
+    color: #333;
+  }
+  
+  .caption {
+    color: #fff;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+  .icon-with-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row-reverse; /* آیکون سمت راست، متن سمت چپ */
+  gap: 4px;
+}
+
+.circle-icon {
+  width: 42px;
+  height: 42px;
+  background-color: transparent;
+  border: 2px solid white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 16px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.circle-icon:hover {
+  background-color: white;
+  color: #333;
+}
+
+.caption {
+  color: white;
+  text-align: right;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+@media (max-width: 576px) {
+  .circle-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 14px;
+  }
+
+  .caption {
+    font-size: 11px;
+  }
+}
+.km-services-bar {
+  background-color: #2a2a2a;
+  padding: 40px 0;
+}
+
+.icon-with-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.circle-icon {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 12px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-size: 24px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.circle-icon:hover {
+  background-color: #fff;
+  color: #333;
+}
+
+.caption {
+  color: #fff;
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+@media (max-width: 576px) {
+  .circle-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+  }
+
+  .caption {
+    font-size: 12px;
+  }
+}
+.latest-news .container h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.news-card {
+  background-color: #f9f9f9;
+  color: #333;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.news-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.news-title {
+  margin: 12px 0 6px;
+  font-size: 1.2rem;
+  flex-grow: 1;
+}
+
+.news-date {
+  font-size: 0.9rem;
+  color: #777;
+}
+
+.news-link {
+  margin-top: 8px;
+  font-size: 0.95rem;
+  color: #007bff;
+  text-decoration: none;
+}
+
+.news-link:hover {
+  text-decoration: underline;
+}
+.latest-news {
+  background-color: #f5f5f5;
+}
+
+.news-card {
+  background-color: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.news-card:hover {
+  transform: translateY(-5px);
+}
+
+.news-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.km-app-section {
+  background-color: #f8f9fa;
+  color: #000;
+}
+
+.app-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.app-subtitle {
+  font-size: 1rem;
+  color: #555;
+}
+
+.download-btn img {
+  max-height: 50px;
+  transition: transform 0.3s ease;
+}
+
+.download-btn img:hover {
+  transform: scale(1.05);
+}
+.latest-news h2.app-title {
+  color: #333;
+  font-weight: 700;
+  text-align: center;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+.latest-news h2.app-title:after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: #0d6efd;
+}
+.sticky-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000; 
+  background-color: #c2c2c2;
+}
+

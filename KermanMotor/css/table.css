@@ -1,0 +1,15 @@
+body {
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.table-container {
+    margin-top: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+h1 {
+    color: #0d6efd;
+    margin-bottom: 20px;
+    text-align: center;
+}
